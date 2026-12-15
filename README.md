@@ -12,13 +12,13 @@ The code will be released in this repository upon acceptance of the manuscript.
 
 DAVA encodes two synchronized camera views and aggregates their temporal features before action classification. During training, Current Boundary Supervision (CBS) and Future Boundary Trend Prediction (FBTP) provide auxiliary supervision for action boundaries and short-term transitions.
 
-![DAVA architecture showing view encoding, adaptive aggregation, and boundary supervision](assets/dava-architecture.png)
+![DAVA architecture showing view encoding, adaptive aggregation, and boundary supervision](DAVA.png)
 
 ### Discrepancy-Guided Reliability Allocation
 
 The DGRA module compares temporal context across views to estimate channel-wise reliability. It reweights and concatenates the two view representations before action prediction.
 
-![DGRA module showing inter-view comparison and channel-wise reliability weighting](assets/dgra-module.png)
+![DGRA module showing inter-view comparison and channel-wise reliability weighting](DGRA.png)
 
 ## Datasets
 
